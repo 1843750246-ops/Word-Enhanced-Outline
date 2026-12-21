@@ -1,0 +1,6 @@
+/obj/
+/out/
+.vs/
+*.user
+*.suo
+~$*
